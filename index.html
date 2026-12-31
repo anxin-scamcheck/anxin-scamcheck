@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>安訊 ScamCheck｜免費詐騙訊息檢查：簡訊、LINE、假投資、假客服一次看懂</title>
-<meta name="description" content="貼上可疑簡訊、LINE 訊息或連結，安訊 ScamCheck 在你的裝置上即時分析詐騙風險訊號，給長輩也看得懂的下一步。免費、不上傳、不需註冊。">
-<meta property="og:title" content="安訊 ScamCheck｜這則訊息是詐騙嗎？">
+<title>詐停停｜免費詐騙訊息檢查：簡訊、LINE、假投資、假客服一次看懂</title>
+<meta name="description" content="貼上可疑簡訊、LINE 訊息或連結，詐停停 在你的裝置上即時分析詐騙風險訊號，給長輩也看得懂的下一步。免費、不上傳、不需註冊。">
+<meta property="og:title" content="詐停停｜這則訊息是詐騙嗎？">
 <meta property="og:description" content="免費詐騙訊息檢查。貼上訊息，30 秒看懂風險。分析只在你的裝置進行。">
 <meta name="robots" content="index,follow">
 <style>
@@ -42,12 +42,12 @@ a{color:var(--brand2)}
 .hidden{display:none}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"安訊 ScamCheck","applicationCategory":"SecurityApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"description":"免費詐騙訊息檢查工具，分析只在使用者裝置進行。"}
+{"@context":"https://schema.org","@type":"WebApplication","name":"詐停停","applicationCategory":"SecurityApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"description":"免費詐騙訊息檢查工具，分析只在使用者裝置進行。"}
 </script>
 </head>
 <body>
 <header><div class="wrap">
-<div class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M24 3 42 9v13c0 12-8 20-18 23C14 42 6 34 6 22V9Z"/><path fill="#0b7a5c" d="m21.5 32.5-6-6 3-3 3 3 8-8 3 3Z"/></svg>安訊 ScamCheck</div>
+<div class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M24 3 42 9v13c0 12-8 20-18 23C14 42 6 34 6 22V9Z"/><path fill="#0b7a5c" d="m21.5 32.5-6-6 3-3 3 3 8-8 3 3Z"/></svg>詐停停</div>
 <p class="tag"><strong>這則訊息是詐騙嗎？先停 30 秒，貼上來看看。</strong><br>簡訊、LINE、假投資、假客服、假包裹——免費檢查，分析只在你的裝置進行，不上傳、不需註冊。</p>
 </div></header>
 <main class="wrap">
@@ -94,7 +94,7 @@ a{color:var(--brand2)}
 
 <section class="card">
 <h2>記住三不原則</h2>
-<p><strong>不點</strong>不明連結、<strong>不給</strong>驗證碼與密碼、<strong>不轉</strong>帳到陌生帳戶。懷疑時撥打 <strong>165</strong>，或先把訊息貼到安訊檢查，再傳給家人一起看。</p>
+<p><strong>不點</strong>不明連結、<strong>不給</strong>驗證碼與密碼、<strong>不轉</strong>帳到陌生帳戶。懷疑時撥打 <strong>165</strong>，或先把訊息貼到詐停停檢查，再傳給家人一起看。</p>
 <!-- Monetization placeholders (inactive until approved accounts exist):
      AdSense slot / Ko-fi support link / affiliate disclosure will be inserted here.
      No ads, tracking or affiliate links are active in v0.1. -->
@@ -116,7 +116,7 @@ a{color:var(--brand2)}
 </ul>
 </section>
 </main>
-<footer><div class="wrap">安訊 ScamCheck v0.1（2026-12-31）· 免費工具 · 分析在本機完成，我們不收集你貼上的內容。<br>本工具提供風險提示，不能取代 165 反詐騙專線與警方判斷。</div></footer>
+<footer><div class="wrap">詐停停 v0.1（2026-12-31）· 免費工具 · 分析在本機完成，我們不收集你貼上的內容。<br>本工具提供風險提示，不能取代 165 反詐騙專線與警方判斷。</div></footer>
 <script>
 const rules=[
 {re:/保證獲利|穩賺|無風險|月報酬|帶單|內線|飆股|保證賺錢|guaranteed (profit|return)/i,w:26,t:"保證獲利話術",d:"正規投資不會保證獲利，這是假投資最典型的開場。"},
@@ -162,7 +162,7 @@ function check(){
   document.getElementById("signals").innerHTML=hits.length?hits.map(h=>`<div class="signal"><b>⚠ ${h.t}</b>${h.d}</div>`).join(""):`<div class="signal ok"><b>未偵測到常見詐騙訊號</b>仍建議確認寄件者身分與官方管道。</div>`;
   const acts=score>=30?["不要點訊息中的連結，也不要回撥訊息裡的電話","自己打開官方 APP／官網，或撥打 165 反詐騙專線確認","把訊息截圖傳給家人，一起看過再決定","若已轉帳或給出卡號，立即聯絡銀行並報警，保存對話紀錄"]:["確認寄件者是官方管道","涉及金錢或個資時，改用官方 APP／官網操作","有疑慮就撥打 165 詢問"];
   document.getElementById("actions").innerHTML=acts.map(a=>`<li>${a}</li>`).join("");
-  lastReport=`【安訊 ScamCheck 檢查結果】風險分數 ${score}/100（${level}）\n偵測訊號：${hits.map(h=>h.t).join("、")||"無明顯訊號"}\n建議：先不要點連結或轉帳，撥打 165 確認。`;
+  lastReport=`【詐停停 檢查結果】風險分數 ${score}/100（${level}）\n偵測訊號：${hits.map(h=>h.t).join("、")||"無明顯訊號"}\n建議：先不要點連結或轉帳，撥打 165 確認。`;
   box.scrollIntoView({behavior:"smooth"});
 }
 </script>
