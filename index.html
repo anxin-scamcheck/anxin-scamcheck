@@ -64,6 +64,7 @@ a{color:var(--brand2)}
 <button class="sample" data-s="【包裹通知】您的包裹地址不完整，請於今日內點擊 https://tw-post-delivery.top 補繳 45 元運費，逾期退回。">假包裹簡訊</button>
 <button class="sample" data-s="老師帶單保證獲利，月報酬 30% 無風險！名額只剩 3 位，現在加入 LINE 群組並下載專屬投資 APP 入金，不要告訴家人。">假投資</button>
 <button class="sample" data-s="您好，這是銀行客服，您的帳戶出現異常，請立即提供簡訊驗證碼與網銀密碼，否則帳戶將被凍結。">假客服</button>
+<button class="sample" data-s="【國稅局通知】2027年最新稅務審查通告，請下載附件 2027年最新稅務審查通告.zip 用電腦查閱，逾期將依法裁罰。">假稅務通知</button>
 <button class="sample" data-s="媽媽，我換新手機了，這是我的新 LINE。等等可以先借我 3 萬嗎？很急，先不要打電話問爸爸。">假冒家人</button>
 </div>
 </section>
@@ -113,6 +114,7 @@ a{color:var(--brand2)}
 <li><a href="fake-job-scam/">假求職：高薪打工先繳費是詐騙</a></li>
 <li><a href="crypto-dating-scam/">假交友投資加密貨幣詐騙</a></li>
 <li><a href="order-anomaly-scam/">假消費異常：訂單是真的，客服是假的</a></li>
+<li><a href="fake-tax-notice-zip/">LINE 假稅務通知 .zip 附件別下載</a></li>
 </ul>
 </section>
 </main>
@@ -131,7 +133,8 @@ const rules=[
 {re:/不要告訴|先不要打電話|保密|不要跟家人說|keep.*secret/i,w:18,t:"要求保密、阻止查證",d:"阻止你問家人，是詐騙保護自己的方法。"},
 {re:/換.*手機|新號碼|借我|急用錢|周轉/i,w:14,t:"假冒親友借錢",d:"先用原本的電話號碼打回去，確認是不是本人。"},
 {re:/加密貨幣|usdt|虛擬貨幣|博弈|娛樂城|crypto/i,w:14,t:"加密貨幣／博弈引導",d:"假交友與假投資常把錢導向難以追回的管道。"},
-{re:/訂單異常|消費異常|重複扣款|取消分期|解除設定/i,w:18,t:"假消費異常／取消分期",d:"取消訂單或分期不需要先轉錢給客服。"}
+{re:/訂單異常|消費異常|重複扣款|取消分期|解除設定/i,w:18,t:"假消費異常／取消分期",d:"取消訂單或分期不需要先轉錢給客服。"},
+{re:/\.zip|壓縮檔|附件.*下載|下載.*附件|稅務審查|審查通告/i,w:24,t:"不明附件／假稅務通知",d:"國稅局不會用 LINE 傳壓縮檔。通訊軟體傳來的官方通知附件可能夾帶木馬，不要下載開啟。"}
 ];
 function urlSignals(text){
   const out=[];const urls=text.match(/https?:\/\/[^\s，。]+|www\.[^\s，。]+|[a-z0-9-]+\.(top|xyz|click|vip|cc|icu|buzz|work|live|online)\b/gi)||[];
